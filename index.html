@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Anonymous Participant: a quiet corner about cinema, anime and manga, gaming, philosophy and creative writing.">
+<title>Anonymous Participant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap">
+<style>
+body{margin:0}
+/* Layout: one quiet column. An eclipse hero, then five interests, each with a label rail on wide screens. */
+:root{
+  --bg:#0e1117; --surface:#151a23; --fg:#dde1e9; --muted:#929bad; --line:#262d3a; --accent:#a9bdd6;
+  --display:"Newsreader",Georgia,serif; --body:"Inter",system-ui,sans-serif;
+  color-scheme:dark;
+}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font:300 16px/1.75 var(--body)}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{max-width:880px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+.hero{text-align:center;padding-block:64px 48px}
+.eclipse{width:148px;height:148px;margin:0 auto 40px;border-radius:50%;background:var(--bg);
+  box-shadow:inset 10px -6px 30px -12px var(--accent),-8px 4px 0 -6px var(--accent),-22px 8px 70px -14px var(--accent);
+  animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{box-shadow:inset 6px -10px 34px -12px var(--accent),-5px 7px 0 -6px var(--accent),-14px 18px 80px -14px var(--accent)}}
+h1{font:300 clamp(2.6rem,10vw,4.6rem)/1.08 var(--display);margin:0 0 18px;text-wrap:balance}
+h1 em{display:block;color:var(--accent)}
+.intro{max-width:34ch;margin:0 auto;color:var(--muted);text-wrap:balance}
+
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding-block:8px 40px}
+nav a{border:1px solid var(--line);border-radius:99px;padding:6px 16px;font-size:14px;color:var(--muted);transition:color .2s,border-color .2s}
+nav a:hover{color:var(--fg);border-color:var(--accent)}
+
+section{border-top:1px solid var(--line);padding-block:56px;display:grid;gap:20px;scroll-margin-top:16px}
+@media(min-width:760px){section{grid-template-columns:220px minmax(0,1fr);gap:40px}}
+h2{font:400 2rem/1.2 var(--display);margin:0;text-wrap:balance}
+.tag{margin:6px 0 0;font:italic 300 1.1rem var(--display);color:var(--accent)}
+section p{margin:0 0 20px;max-width:60ch}
+h3{font:500 12px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:32px 0 14px}
+
+.works{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));column-gap:28px}
+.works li{font:400 1.3rem/1.4 var(--display);padding:11px 0;border-bottom:1px solid var(--line)}
+
+.game{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:28px 24px}
+.game strong{display:block;font:300 clamp(2rem,8vw,3rem)/1.1 var(--display);margin-bottom:6px}
+.game span{color:var(--muted);font-size:14px}
+
+.questions{list-style:none;margin:0;padding:0}
+.questions li{font:italic 300 1.45rem/1.45 var(--display);padding:10px 0}
+.questions li:nth-child(even){color:var(--accent)}
+
+footer{border-top:1px solid var(--line);text-align:center;padding-block:64px 56px}
+footer p{font:italic 300 1.5rem/1.5 var(--display);margin:0 auto 24px;max-width:24ch;text-wrap:balance}
+footer a{font-size:14px;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){.eclipse{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="wrap" id="top">
+  <header class="hero">
+    <div class="eclipse" aria-hidden="true"></div>
+    <h1>Anonymous <em>Participant</em></h1>
+    <p class="intro">No face and no biography. Only the things that keep me thinking.</p>
+  </header>
+
+  <nav aria-label="Interests">
+    <a href="#cinema">Cinema</a>
+    <a href="#anime">Anime &amp; Manga</a>
+    <a href="#games">Gaming</a>
+    <a href="#philosophy">Philosophy</a>
+    <a href="#writing">Writing</a>
+  </nav>
+
+  <main>
+    <section id="cinema">
+      <div><h2>Cinema</h2><p class="tag">Endings you don't see coming</p></div>
+      <div>
+        <p>I'm drawn to psychological and philosophical films, and to mysteries, investigations and crime stories that carry deep ideas. I watch for the direction, the cinematography, the way characters are built and the meanings hidden in symbols.</p>
+        <h3>Works I love</h3>
+        <ul class="works">
+          <li>Breaking Bad</li><li>La Haine</li><li>Prisoners</li><li>Memento</li><li>Zodiac</li><li>Incendies</li><li>Memories of Murder</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="anime">
+      <div><h2>Anime &amp; Manga</h2><p class="tag">Dark worlds, complex people</p></div>
+      <div>
+        <p>I look for deep stories, dark atmospheres and complicated characters, with powerful fights, distinctive art direction and fantasy worlds that have a psychological and philosophical side. I enjoy taking apart their characters, events and ideas.</p>
+        <h3>On my mind</h3>
+        <ul class="works">
+          <li>Berserk</li><li>Mob Psycho 100</li><li>Frieren</li><li>Overlord</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="games">
+      <div><h2>Gaming</h2><p class="tag">Strange and unmistakable</p></div>
+      <div>
+        <p>I love action and combat games, especially strange, dark ones. What wins me over is an experience that feels different in its story, music or way of playing, with an artistic identity of its own.</p>
+        <div class="game"><strong>Hotline Miami</strong><span>A favourite</span></div>
+      </div>
+    </section>
+
+    <section id="philosophy">
+      <div><h2>Philosophy</h2><p class="tag">Questions left open</p></div>
+      <div>
+        <p>I think about human nature and its contradictions, and connect those ideas to daily life, films and literature.</p>
+        <ul class="questions">
+          <li>Why does anything exist?</li>
+          <li>What makes me the same person over time?</li>
+          <li>What gives a life its meaning?</li>
+          <li>Are we really free?</li>
+          <li>How is the mind tied to the body?</li>
+        </ul>
+        <h3>Thinkers I return to</h3>
+        <ul class="works"><li>Plato</li><li>Descartes</li><li>Spinoza</li></ul>
+      </div>
+    </section>
+
+    <section id="writing">
+      <div><h2>Writing</h2><p class="tag">Something that stays with you</p></div>
+      <div>
+        <p>I write creatively: psychological and surreal stories, and horror. I like complex characters, mysterious events and unexpected endings.</p>
+        <p>My themes are life, death, existence and what it is to be human. I'm always trying to make work that leaves a mark and has a character of its own.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>You've reached the end, and you still don't know who I am.</p>
+    <a href="#top">Back to the beginning ↑</a>
+  </footer>
+</div>
+</body>
+</html>
